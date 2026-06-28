@@ -1,0 +1,11 @@
+# Open VS Code integrated terminal
+# Press Ctrl+` (backtick) to open terminal
+
+# Create new directory
+mkdir traffic-flow-prediction
+cd traffic-flow-prediction
+
+# Initialize git (optional)
+git init
+
+# Copy project files here
